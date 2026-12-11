@@ -1,0 +1,497 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a030727963a7d6d40869eea65e785151, type: 3}
+  m_Name: AudioConfig
+  m_EditorClassIdentifier: VRRange.Runtime::VRRange.AudioConfig
+  shot:
+    clips:
+    - {fileID: 8300000, guid: 53352fbabe6c10b45917b294559c8d45, type: 3}
+    - {fileID: 8300000, guid: d3c2c5b7c9a555e43b86c5792b2eb5b3, type: 3}
+    - {fileID: 8300000, guid: 07729822b56f91442889de50642401f5, type: 3}
+    - {fileID: 8300000, guid: c0cda7886526ded4589cb36df1434054, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 3
+    maxDistance: 400
+    delay: 0
+    category: 0
+    priority: 0
+  shotTail:
+    clips:
+    - {fileID: 8300000, guid: 5e1735d9e47450b439415ac9658d7bd1, type: 3}
+    - {fileID: 8300000, guid: 5a927533052e9bd4aa354b125f22a20c, type: 3}
+    - {fileID: 8300000, guid: acbf796ee41007a43acf1d4ff3157bdd, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 0.5
+    minDistance: 5
+    maxDistance: 400
+    delay: 0.06
+    category: 0
+    priority: 10
+  dryFire:
+    clips:
+    - {fileID: 8300000, guid: 9bf5376201b5b2a459105b8355332767, type: 3}
+    - {fileID: 8300000, guid: 7cb75bd651b6b514cbbcec11573b3272, type: 3}
+    - {fileID: 8300000, guid: d9cf7b7f4da143b4096bad170cbd6c95, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 15
+    delay: 0
+    category: 0
+    priority: 128
+  boltBack:
+    clips:
+    - {fileID: 8300000, guid: d35b340131a34524ea50ae775de31caf, type: 3}
+    - {fileID: 8300000, guid: f3ebfc98ce4425f41b54bad01f06bd25, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 15
+    delay: 0
+    category: 0
+    priority: 128
+  boltForward:
+    clips:
+    - {fileID: 8300000, guid: ba529121768b9104db17016c0bd9f5ef, type: 3}
+    - {fileID: 8300000, guid: 29f8c61e9de6a7e4498cc8bb71eecea1, type: 3}
+    - {fileID: 8300000, guid: 1602eb0649e07824ea265050626b9b6b, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 20
+    delay: 0
+    category: 0
+    priority: 128
+  magInsert:
+    clips:
+    - {fileID: 8300000, guid: c9ad62a63148cde49a2198e5655c5b98, type: 3}
+    - {fileID: 8300000, guid: bb39da88348dc364cb3d06561bd1d676, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 15
+    delay: 0
+    category: 0
+    priority: 128
+  magRelease:
+    clips:
+    - {fileID: 8300000, guid: 575dff45bffb114418bedf4ef6c52c63, type: 3}
+    - {fileID: 8300000, guid: 052346f0452ad4744953ddc47373252f, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 15
+    delay: 0
+    category: 0
+    priority: 128
+  selectorSwitch:
+    clips:
+    - {fileID: 8300000, guid: fbe00b173edc9724d97a86f13b20b51b, type: 3}
+    - {fileID: 8300000, guid: f7880df04dbd96147948129c7fad22c3, type: 3}
+    - {fileID: 8300000, guid: 45856b8bb8219c041902b41b27d854f0, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 10
+    delay: 0
+    category: 0
+    priority: 128
+  liveRoundEject:
+    clips:
+    - {fileID: 8300000, guid: 8341ca0d9f76d0842add998e9ca5ebb1, type: 3}
+    - {fileID: 8300000, guid: 6945df83a801a154fb1b4a7a1f45beda, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 10
+    delay: 0
+    category: 0
+    priority: 128
+  weaponGrab:
+    clips:
+    - {fileID: 8300000, guid: a6e28f7c0d23b704da6cf8941cbcf26f, type: 3}
+    - {fileID: 8300000, guid: 32a2aadee2dd1854cb9a78706218c2df, type: 3}
+    volume: 0.6
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 8
+    delay: 0
+    category: 0
+    priority: 128
+  magazineFromPouch:
+    clips:
+    - {fileID: 8300000, guid: 896c6fb9889be4842b0a219b887794c0, type: 3}
+    - {fileID: 8300000, guid: eb5173fe006483f4a90485d79482ca58, type: 3}
+    volume: 0.6
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 8
+    delay: 0
+    category: 0
+    priority: 128
+  weaponRespawn:
+    clips:
+    - {fileID: 8300000, guid: be87e12f44a9ecd4d85d9c1e7773434c, type: 3}
+    volume: 0.7
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 1
+    maxDistance: 10
+    delay: 0
+    category: 0
+    priority: 128
+  weaponImpacts:
+    minVelocity: 0.35
+    heavyVelocity: 2.2
+    maxVelocity: 6
+    cooldown: 0.1
+    defaultLight:
+      clips:
+      - {fileID: 8300000, guid: 166ac020e3cc1de4f9ae478901582e06, type: 3}
+      - {fileID: 8300000, guid: 197944f8988b31a42b0187412054717e, type: 3}
+      - {fileID: 8300000, guid: 4bef0d8c4e825b749bb85131e772603d, type: 3}
+      volume: 1
+      pitchVariance: 0.05
+      spatialBlend: 1
+      minDistance: 1
+      maxDistance: 40
+      delay: 0
+      category: 0
+      priority: 128
+    defaultHeavy:
+      clips:
+      - {fileID: 8300000, guid: 70289c32d95e00540b4f41d04dde3787, type: 3}
+      - {fileID: 8300000, guid: 4e7d004b8854eda41910a9f779cdcfae, type: 3}
+      - {fileID: 8300000, guid: 10959279904be9d408d3d6d3ce989da6, type: 3}
+      volume: 1
+      pitchVariance: 0.05
+      spatialBlend: 1
+      minDistance: 1
+      maxDistance: 40
+      delay: 0
+      category: 0
+      priority: 128
+    perSurface:
+    - surface: 0
+      light:
+        clips:
+        - {fileID: 8300000, guid: a1a5e55ecbde18a4d90d513896013d87, type: 3}
+        - {fileID: 8300000, guid: 833c1eacd113b864a8cf82b6c156fad2, type: 3}
+        volume: 1
+        pitchVariance: 0.05
+        spatialBlend: 1
+        minDistance: 1
+        maxDistance: 15
+        delay: 0
+        category: 0
+        priority: 128
+      heavy:
+        clips:
+        - {fileID: 8300000, guid: a1a5e55ecbde18a4d90d513896013d87, type: 3}
+        - {fileID: 8300000, guid: 833c1eacd113b864a8cf82b6c156fad2, type: 3}
+        volume: 1
+        pitchVariance: 0.05
+        spatialBlend: 1
+        minDistance: 1
+        maxDistance: 15
+        delay: 0
+        category: 0
+        priority: 128
+  magazineImpacts:
+    minVelocity: 0.35
+    heavyVelocity: 2.2
+    maxVelocity: 6
+    cooldown: 0.1
+    defaultLight:
+      clips:
+      - {fileID: 8300000, guid: 70c69e7a1760aa846b8b3795909a3875, type: 3}
+      - {fileID: 8300000, guid: d41b8b9ec20f9404a94c182eb75c119e, type: 3}
+      - {fileID: 8300000, guid: 42aa80e580d97024d92d89aff1d588a5, type: 3}
+      volume: 1
+      pitchVariance: 0.05
+      spatialBlend: 1
+      minDistance: 1
+      maxDistance: 40
+      delay: 0
+      category: 0
+      priority: 128
+    defaultHeavy:
+      clips:
+      - {fileID: 8300000, guid: 248274137d80e184781ddee14040f11f, type: 3}
+      - {fileID: 8300000, guid: c17aecfd037b7ab43af95a9250b2caa5, type: 3}
+      volume: 1
+      pitchVariance: 0.05
+      spatialBlend: 1
+      minDistance: 1
+      maxDistance: 40
+      delay: 0
+      category: 0
+      priority: 128
+    perSurface:
+    - surface: 0
+      light:
+        clips:
+        - {fileID: 8300000, guid: a1a5e55ecbde18a4d90d513896013d87, type: 3}
+        - {fileID: 8300000, guid: 833c1eacd113b864a8cf82b6c156fad2, type: 3}
+        volume: 1
+        pitchVariance: 0.05
+        spatialBlend: 1
+        minDistance: 1
+        maxDistance: 15
+        delay: 0
+        category: 0
+        priority: 128
+      heavy:
+        clips:
+        - {fileID: 8300000, guid: a1a5e55ecbde18a4d90d513896013d87, type: 3}
+        - {fileID: 8300000, guid: 833c1eacd113b864a8cf82b6c156fad2, type: 3}
+        volume: 1
+        pitchVariance: 0.05
+        spatialBlend: 1
+        minDistance: 1
+        maxDistance: 15
+        delay: 0
+        category: 0
+        priority: 128
+  casingImpacts:
+    minVelocity: 0.25
+    heavyVelocity: 1.6
+    maxVelocity: 4
+    cooldown: 0.08
+    defaultLight:
+      clips:
+      - {fileID: 8300000, guid: 9f09562ca81412c419bba05bf96d0bef, type: 3}
+      - {fileID: 8300000, guid: 637ddcd802562e9438529bfee808426e, type: 3}
+      - {fileID: 8300000, guid: f77fed12141e4384ea87d6bacdfeb4f8, type: 3}
+      - {fileID: 8300000, guid: 378efe6f83c2faf4996bbc7ecc678c37, type: 3}
+      volume: 0.5
+      pitchVariance: 0.05
+      spatialBlend: 1
+      minDistance: 1
+      maxDistance: 40
+      delay: 0
+      category: 0
+      priority: 128
+    defaultHeavy:
+      clips:
+      - {fileID: 8300000, guid: 9f09562ca81412c419bba05bf96d0bef, type: 3}
+      - {fileID: 8300000, guid: 637ddcd802562e9438529bfee808426e, type: 3}
+      - {fileID: 8300000, guid: f77fed12141e4384ea87d6bacdfeb4f8, type: 3}
+      - {fileID: 8300000, guid: 378efe6f83c2faf4996bbc7ecc678c37, type: 3}
+      volume: 0.8
+      pitchVariance: 0.05
+      spatialBlend: 1
+      minDistance: 1
+      maxDistance: 40
+      delay: 0
+      category: 0
+      priority: 128
+    perSurface:
+    - surface: 0
+      light:
+        clips:
+        - {fileID: 8300000, guid: 9750d49ada59c2244952d96ba333c3e7, type: 3}
+        - {fileID: 8300000, guid: 8941c9a8e2f866746831c987fd490fca, type: 3}
+        - {fileID: 8300000, guid: cdc172eaa5d52ee4a9d1d6f35c586e33, type: 3}
+        volume: 1
+        pitchVariance: 0.05
+        spatialBlend: 1
+        minDistance: 1
+        maxDistance: 15
+        delay: 0
+        category: 0
+        priority: 128
+      heavy:
+        clips:
+        - {fileID: 8300000, guid: 9750d49ada59c2244952d96ba333c3e7, type: 3}
+        - {fileID: 8300000, guid: 8941c9a8e2f866746831c987fd490fca, type: 3}
+        - {fileID: 8300000, guid: cdc172eaa5d52ee4a9d1d6f35c586e33, type: 3}
+        volume: 1
+        pitchVariance: 0.05
+        spatialBlend: 1
+        minDistance: 1
+        maxDistance: 15
+        delay: 0
+        category: 0
+        priority: 128
+  liveRoundImpacts:
+    minVelocity: 0.25
+    heavyVelocity: 1.6
+    maxVelocity: 4
+    cooldown: 0.08
+    defaultLight:
+      clips:
+      - {fileID: 8300000, guid: 9f09562ca81412c419bba05bf96d0bef, type: 3}
+      - {fileID: 8300000, guid: 637ddcd802562e9438529bfee808426e, type: 3}
+      - {fileID: 8300000, guid: f77fed12141e4384ea87d6bacdfeb4f8, type: 3}
+      - {fileID: 8300000, guid: 378efe6f83c2faf4996bbc7ecc678c37, type: 3}
+      volume: 0.6
+      pitchVariance: 0.05
+      spatialBlend: 1
+      minDistance: 1
+      maxDistance: 40
+      delay: 0
+      category: 0
+      priority: 128
+    defaultHeavy:
+      clips:
+      - {fileID: 8300000, guid: 9f09562ca81412c419bba05bf96d0bef, type: 3}
+      - {fileID: 8300000, guid: 637ddcd802562e9438529bfee808426e, type: 3}
+      - {fileID: 8300000, guid: f77fed12141e4384ea87d6bacdfeb4f8, type: 3}
+      - {fileID: 8300000, guid: 378efe6f83c2faf4996bbc7ecc678c37, type: 3}
+      volume: 1
+      pitchVariance: 0.05
+      spatialBlend: 1
+      minDistance: 1
+      maxDistance: 40
+      delay: 0
+      category: 0
+      priority: 128
+    perSurface:
+    - surface: 0
+      light:
+        clips:
+        - {fileID: 8300000, guid: 9750d49ada59c2244952d96ba333c3e7, type: 3}
+        - {fileID: 8300000, guid: 8941c9a8e2f866746831c987fd490fca, type: 3}
+        - {fileID: 8300000, guid: cdc172eaa5d52ee4a9d1d6f35c586e33, type: 3}
+        volume: 1
+        pitchVariance: 0.05
+        spatialBlend: 1
+        minDistance: 1
+        maxDistance: 15
+        delay: 0
+        category: 0
+        priority: 128
+      heavy:
+        clips:
+        - {fileID: 8300000, guid: 9750d49ada59c2244952d96ba333c3e7, type: 3}
+        - {fileID: 8300000, guid: 8941c9a8e2f866746831c987fd490fca, type: 3}
+        - {fileID: 8300000, guid: cdc172eaa5d52ee4a9d1d6f35c586e33, type: 3}
+        volume: 1
+        pitchVariance: 0.05
+        spatialBlend: 1
+        minDistance: 1
+        maxDistance: 15
+        delay: 0
+        category: 0
+        priority: 128
+  hitMetal:
+    clips:
+    - {fileID: 8300000, guid: ea1d82c47b24c2c44beaf7d42e61423c, type: 3}
+    - {fileID: 8300000, guid: b335fcf31983c604c836be278fc48c04, type: 3}
+    - {fileID: 8300000, guid: 627efdd5c711df549bde9842345dcab1, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 4
+    maxDistance: 300
+    delay: 0
+    category: 0
+    priority: 20
+  hitWood:
+    clips:
+    - {fileID: 8300000, guid: e3419b62dd3b3184581f91d0d0bf5287, type: 3}
+    - {fileID: 8300000, guid: c4e0819fd5a0a5a488e3bd6336a97920, type: 3}
+    - {fileID: 8300000, guid: 609ae981e942b4247a776a90dd6ea795, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 3
+    maxDistance: 200
+    delay: 0
+    category: 0
+    priority: 40
+  hitPaper:
+    clips:
+    - {fileID: 8300000, guid: f4cbee75737334b438aa46dab50bec22, type: 3}
+    - {fileID: 8300000, guid: 811afe8884ac09943b8cc06605c0c674, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 3
+    maxDistance: 150
+    delay: 0
+    category: 0
+    priority: 40
+  hitSand:
+    clips:
+    - {fileID: 8300000, guid: 85a4e5d443c2c7147972625301832ea3, type: 3}
+    - {fileID: 8300000, guid: 0fa32b5392ed67d4684416c419af3897, type: 3}
+    - {fileID: 8300000, guid: db715a1bb0c95c24991087da1895a992, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 2
+    maxDistance: 120
+    delay: 0
+    category: 0
+    priority: 60
+  hitStone:
+    clips:
+    - {fileID: 8300000, guid: ee8b43f32843b034385b14ad2bce632e, type: 3}
+    - {fileID: 8300000, guid: 999f3ce76b44a214282be74c1e38a9e4, type: 3}
+    volume: 1
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 3
+    maxDistance: 200
+    delay: 0
+    category: 0
+    priority: 40
+  windLoop:
+    clips:
+    - {fileID: 8300000, guid: 87dd9421e9886114781bbcbef579a955, type: 3}
+    volume: 0.35
+    pitchVariance: 0.05
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 40
+    delay: 0
+    category: 1
+    priority: 128
+  windGusts:
+    clips:
+    - {fileID: 8300000, guid: a02f175112f3d0246aac751d355b15dd, type: 3}
+    - {fileID: 8300000, guid: 778d4018a153f7b49bc55a70fe1e8aca, type: 3}
+    - {fileID: 8300000, guid: befbe26c1e405c546a20ef21cab31e86, type: 3}
+    volume: 0.4
+    pitchVariance: 0.05
+    spatialBlend: 1
+    minDistance: 5
+    maxDistance: 60
+    delay: 0
+    category: 1
+    priority: 200
+  gustInterval: {x: 8, y: 20}
+  uiClick:
+    clips:
+    - {fileID: 8300000, guid: 98eeae1eb4776fa49ace64fa6acff7b4, type: 3}
+    volume: 0.5
+    pitchVariance: 0.05
+    spatialBlend: 0
+    minDistance: 1
+    maxDistance: 40
+    delay: 0
+    category: 2
+    priority: 128

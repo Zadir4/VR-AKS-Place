@@ -1,0 +1,75 @@
+# ===== Unity: генерируемые папки =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Временные файлы инструментов (Unity MCP / сборка)
+/.utmp/
+
+# Ассет-сторы и превью
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Сборки: APK / AAB и отладочные данные
+*.apk
+*.aab
+*.unitypackage
+*.app
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+crashlytics-build.properties
+
+# Сгенерированные Unity файлы IDE (пересоздаются редактором)
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+ExportedObj/
+.consulo/
+
+# Метаданные отладки
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Gradle (Android)
+.gradle/
+
+# Автосохранения сцен
+/[Aa]ssets/[Ss]cenes/[Ss]cenes.meta~
+sysinfo.txt
+
+# Unity Cloud Build / Addressables
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# ===== IDE и редакторы =====
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== ОС =====
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
