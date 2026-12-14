@@ -124,5 +124,36 @@ namespace VRRange.Tests
 
             Assert.IsEmpty(_exceptions, "Исключения во время теста:\n" + string.Join("\n", _exceptions.Take(5)));
         }
+
+        /// <summary>
+        /// Все автоматы (на каждой огневой позиции): лежащий рядом со своим рубежом не возвращается сам,
+        /// а «Сбросить стрельбище» возвращает каждый на его собственный стол.
+        /// </summary>
+        [UnityTest]
+        public IEnumerator Range_AllWeaponsReturnToOwnTable()
+        {
+            var weapons = Object.FindObjectsByType<Firearm>(FindObjectsSortMode.None);
+            Assert.IsNotEmpty(weapons, "Нет автоматов в сцене");
+            var start = weapons.ToDictionary(w => w, w => w.transform.position);
+
+            // Чуть приподнять каждый автомат над столом: он остаётся у своего рубежа и не должен возвращаться.
+            foreach (var w in weapons)
+            {
+                w.Body.isKinematic = true;
+                w.transform.position = start[w] + Vector3.up * 0.4f;
+            }
+            yield return new WaitForSeconds(4f); // больше returnDelay (3 с)
+            foreach (var w in weapons)
+                Assert.Greater(Vector3.Distance(w.transform.position, start[w]), 0.3f,
+                    $"{w.name} вернулся на стол сам, хотя лежит у своего огневого рубежа (неверный firingLine?)");
+
+            RangeManager.Instance.ResetRange();
+            yield return null;
+            foreach (var w in weapons)
+                Assert.Less(Vector3.Distance(w.transform.position, start[w]), 0.15f,
+                    $"{w.name} не вернулся на свой стол после сброса стрельбища");
+
+            Assert.IsEmpty(_exceptions, "Исключения во время теста:\n" + string.Join("\n", _exceptions.Take(5)));
+        }
     }
 }

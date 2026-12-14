@@ -3,14 +3,12 @@ using UnityEngine;
 namespace VRRange
 {
     /// <summary>
-    /// «Сбросить стрельбище»: автомат на стол (без магазина, не взведён), убрать магазины, гильзы и дырки.
+    /// «Сбросить стрельбище»: все автоматы на свои столы (без магазина, не взведены), убрать магазины, гильзы и дырки.
+    /// Автоматы находятся в сцене сами — при добавлении новой огневой позиции ничего привязывать не нужно.
     /// </summary>
     public class RangeManager : MonoBehaviour
     {
         public static RangeManager Instance { get; private set; }
-
-        [SerializeField] Firearm weapon;
-        [SerializeField] WeaponReturn weaponReturn;
 
         void Awake() => Instance = this;
 
@@ -21,8 +19,11 @@ namespace VRRange
 
         public void ResetRange()
         {
-            if (weaponReturn != null) weaponReturn.ReturnToTable();
-            if (weapon != null) weapon.ResetWeapon();
+            foreach (var weapon in FindObjectsByType<Firearm>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
+            {
+                if (weapon.TryGetComponent(out WeaponReturn weaponReturn)) weaponReturn.ReturnToTable();
+                weapon.ResetWeapon();
+            }
             if (MagazineManager.Instance != null) MagazineManager.Instance.DespawnAll();
             if (EffectsManager.Instance != null) EffectsManager.Instance.ClearAll();
         }

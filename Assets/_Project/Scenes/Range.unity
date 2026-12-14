@@ -1666,7 +1666,7 @@ PrefabInstance:
     - target: {fileID: 9053396492321786713, guid: e21b730412c28794baadea2937bd928d, type: 3}
       propertyPath: firingLine
       value: 
-      objectReference: {fileID: 239715657}
+      objectReference: {fileID: 1499127090}
     - target: {fileID: 9053396492321786713, guid: e21b730412c28794baadea2937bd928d, type: 3}
       propertyPath: allowedArea
       value: 
@@ -2182,8 +2182,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f9860a90b74b8247975935efa3388a1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: VRRange.Runtime::VRRange.RangeManager
-  weapon: {fileID: 330051564}
-  weaponReturn: {fileID: 330051563}
 --- !u!4 &1575251226
 Transform:
   m_ObjectHideFlags: 0

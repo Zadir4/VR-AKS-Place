@@ -89,7 +89,7 @@ namespace VRRange.EditorTools
             var rig = Spawn(RigFactory.RigPath, PlayerStart, Quaternion.LookRotation(Downrange, Vector3.up));
 
             // ── Системы ──
-            var systems = Systems(weapon);
+            var systems = Systems();
 
             // ── UI ──
             var es = new GameObject("EventSystem");
@@ -277,7 +277,7 @@ namespace VRRange.EditorTools
 
         // ───────────────────────── Системы ─────────────────────────
 
-        static GameObject Systems(GameObject weapon)
+        static GameObject Systems()
         {
             var root = new GameObject("Systems");
             var wcfg = AssetFactory.WeaponConfig;
@@ -335,9 +335,7 @@ namespace VRRange.EditorTools
             EU.Ref(mm, "prefab", AssetDatabase.LoadAssetAtPath<GameObject>(PrefabFactory.MagazinePath).GetComponent<MagazineInteractable>());
             EU.Ref(mm, "config", wcfg);
 
-            var rm = root.AddComponent<RangeManager>();
-            EU.Ref(rm, "weapon", weapon.GetComponent<Firearm>());
-            EU.Ref(rm, "weaponReturn", weapon.GetComponent<WeaponReturn>());
+            root.AddComponent<RangeManager>(); // автоматы находит сам при сбросе
 
             root.AddComponent<VRInput>();
             root.AddComponent<XRPerformanceSettings>();
